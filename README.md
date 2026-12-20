@@ -4,9 +4,7 @@
 
 ### 🎓 Student · 🌐 Personal website builder · 🛠️ Projects, portfolio and experiments
 
-## 🌐 Main website: [sunvizamin.bro.bd](https://sunvizamin.bro.bd)
-
-[![GitHub](https://img.shields.io/badge/GitHub-SunviAFK-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SunviAFK) ![Profile views](https://komarev.com/ghpvc/?username=SunviAFK&label=Profile%20views&color=blue&style=for-the-badge)
+[![Main Website](https://img.shields.io/badge/Main%20Website-sunvizamin.bro.bd-blue?style=for-the-badge)](https://sunvizamin.bro.bd) [![GitHub](https://img.shields.io/badge/GitHub-SunviAFK-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SunviAFK) ![Profile views](https://komarev.com/ghpvc/?username=SunviAFK&label=Profile%20views&color=blue&style=for-the-badge)
 
 Also live at [sunvi.asf.run](https://sunvi.asf.run) · [sunvialways.cyou](https://sunvialways.cyou)
 
@@ -33,7 +31,7 @@ I build and maintain my main personal website — one landing page, one folder p
 > I don't use AI to build my website. I just ask it questions, it writes the code, I press commit, and we both pretend I knew what I was doing. Teamwork. 🤝
 
 - 🐛 **Debugging strategy:** stare at the error, lowkey panic, paste it into AI, then act like that was my plan all along. No cap.
-- 👯 AI is my pair programmer. I bring the vibes, it brings the syntax. Fair trade, fr fr.
+- 👯 AI is my pair programmer. I bring the vibes, it brings the syntax. Fair trade.
 - ✅ If the page works first try, I built it. If it doesn't... also me, just with extra steps and a chatbot in the group chat.
 - 🎯 Prompt engineering? Bestie, I just type "pls fix" with confidence.
 - 📚 Stack Overflow walked so AI could run... straight into my repo.
