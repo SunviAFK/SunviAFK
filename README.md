@@ -20,6 +20,26 @@ Live at [sunvi.asf.run](https://sunvi.asf.run) · [sunvizamin.bro.bd](https://su
 - ☁️ I deploy my site with **Vercel** and **Render**, with auto deploy from GitHub.
 - ✨ I like turning small ideas into live pages that anyone can open.
 
+## 🌐 Personal website builder
+
+I build and maintain my personal website at [sunvi.asf.run](https://sunvi.asf.run) (also [sunvizamin.bro.bd](https://sunvizamin.bro.bd)) — one landing page, one folder per project, auto deployed with Vercel and Render. Portfolio, ASCII art, Bangla projects, experiments: if I make it, it gets a page.
+
+### 🤖 Totally-not-AI-powered website building
+
+![Powered by AI (allegedly)](https://img.shields.io/badge/Powered%20by-AI%20(allegedly)-purple?style=for-the-badge)
+
+> I don't use AI to build my website. I just ask it questions, it writes the code, I press commit, and we both pretend I knew what I was doing. Teamwork. 🤝
+
+- 🐛 **Debugging strategy:** stare at the error, lowkey panic, paste it into AI, then act like that was my plan all along. No cap.
+- 👯 AI is my pair programmer. I bring the vibes, it brings the syntax. Fair trade, fr fr.
+- ✅ If the page works first try, I built it. If it doesn't... also me, just with extra steps and a chatbot in the group chat.
+- 🎯 Prompt engineering? Bestie, I just type "pls fix" with confidence.
+- 📚 Stack Overflow walked so AI could run... straight into my repo.
+- 😴 I'm not lazy, I'm just in my automation era. ✨
+- 🧠 Brain: 10% logic, 90% "wait, let me ask the robot real quick."
+
+<sub>Disclaimer: I do actually read the code before committing. Mostly. Sometimes. Okay, moving on. 💀</sub>
+
 ## 🚀 Featured projects
 
 | Project | Live link | What it is |
@@ -58,6 +78,6 @@ Live at [sunvi.asf.run](https://sunvi.asf.run) · [sunvizamin.bro.bd](https://su
 
 [![Website](https://img.shields.io/badge/Website-sunvi.asf.run-green?style=for-the-badge)](https://sunvi.asf.run) [![GitHub](https://img.shields.io/badge/GitHub-%40SunviAFK-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SunviAFK)
 
-<sub>Thanks for visiting! ⭐ Star a project if you like it.</sub>
+<sub>Thanks for visiting! ⭐ Star a project if you like it. (The AI made me say that. I would've said it anyway, probably.)</sub>
 
 </div>
