@@ -6,7 +6,7 @@
 
 ## 🌐 Main website: [sunvizamin.bro.bd](https://sunvizamin.bro.bd)
 
-[![Main Website](https://img.shields.io/badge/Main%20Website-sunvizamin.bro.bd-blue?style=for-the-badge)](https://sunvizamin.bro.bd) [![GitHub](https://img.shields.io/badge/GitHub-SunviAFK-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SunviAFK) ![Profile views](https://komarev.com/ghpvc/?username=SunviAFK&label=Profile%20views&color=blue&style=for-the-badge)
+[![GitHub](https://img.shields.io/badge/GitHub-SunviAFK-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SunviAFK) ![Profile views](https://komarev.com/ghpvc/?username=SunviAFK&label=Profile%20views&color=blue&style=for-the-badge)
 
 Also live at [sunvi.asf.run](https://sunvi.asf.run) · [sunvialways.cyou](https://sunvialways.cyou)
 
@@ -18,13 +18,13 @@ Also live at [sunvi.asf.run](https://sunvi.asf.run) · [sunvialways.cyou](https:
 
 - 🎓 I'm a student building and learning by making real projects.
 - 🌱 I'm growing my skills with **HTML**, **CSS** and **JavaScript**.
-- 🚀 My main website brings my projects together at [sunvizamin.bro.bd](https://sunvizamin.bro.bd) — also at [sunvi.asf.run](https://sunvi.asf.run) and [sunvialways.cyou](https://sunvialways.cyou).
+- 🚀 My main website brings all my projects together in one place.
 - ☁️ I deploy my site with **Vercel** and **Render**, with auto deploy from GitHub.
 - ✨ I like turning small ideas into live pages that anyone can open.
 
 ## 🌐 Personal website builder
 
-I build and maintain my main personal website at [sunvizamin.bro.bd](https://sunvizamin.bro.bd) — one landing page, one folder per project, auto deployed with Vercel and Render. Portfolio, ASCII art, Bangla projects, experiments: if I make it, it gets a page. You can also find it at [sunvi.asf.run](https://sunvi.asf.run) and [sunvialways.cyou](https://sunvialways.cyou).
+I build and maintain my main personal website — one landing page, one folder per project, auto deployed with Vercel and Render. Portfolio, ASCII art, Bangla projects, experiments: if I make it, it gets a page.
 
 ### 🤖 Totally-not-AI-powered website building
 
@@ -54,8 +54,6 @@ I build and maintain my main personal website at [sunvizamin.bro.bd](https://sun
 | 🎢 Laughing Funicular | [sunvizamin.bro.bd/laughing-funicular/](https://sunvizamin.bro.bd/laughing-funicular/) | Laughing Funicular project |
 | 💌 Valentine | [sunvizamin.bro.bd/valentine/](https://sunvizamin.bro.bd/valentine/) | Valentine project page |
 
-<sub>Also live at [sunvi.asf.run](https://sunvi.asf.run) and [sunvialways.cyou](https://sunvialways.cyou).</sub>
-
 ## 🧰 Tech stack
 
 <div align="center">
@@ -80,7 +78,7 @@ I build and maintain my main personal website at [sunvizamin.bro.bd](https://sun
 
 <div align="center">
 
-[![Main Website](https://img.shields.io/badge/Main%20Website-sunvizamin.bro.bd-blue?style=for-the-badge)](https://sunvizamin.bro.bd) [![Website](https://img.shields.io/badge/Website-sunvi.asf.run-green?style=for-the-badge)](https://sunvi.asf.run) [![Website](https://img.shields.io/badge/Website-sunvialways.cyou-blueviolet?style=for-the-badge)](https://sunvialways.cyou) [![GitHub](https://img.shields.io/badge/GitHub-%40SunviAFK-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SunviAFK)
+[![GitHub](https://img.shields.io/badge/GitHub-%40SunviAFK-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SunviAFK)
 
 <sub>Thanks for visiting! ⭐ Star a project if you like it. (The AI made me say that. I would've said it anyway, probably.)</sub>
 
