@@ -68,7 +68,7 @@ I build and maintain my main personal website — one landing page, one folder p
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SunviAFK&layout=compact&theme=tokyonight)
 
-![GitHub streak](https://streak-stats.demolab.com/?user=SunviAFK&theme=tokyonight)
+![GitHub streak](https://streak-stats.demolab.com/?user=SunviAFK&theme=tokyonight&timezone=Asia%2FDhaka)
 
 </div>
 
