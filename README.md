@@ -15,7 +15,7 @@ Also live at [sunvi.asf.run](https://sunvi.asf.run) · [sunvialways.cyou](https:
 ## 🙋 About me
 
 - 🎓 I'm a student building and learning by making real projects.
-- 🌱 I'm growing my skills with **HTML**, **CSS** and **JavaScript**.
+- 🌱 I'm growing my skills with **HTML**, **CSS** and **JavaScript**. (Using AI)
 - 🚀 My main website brings all my projects together in one place.
 - ☁️ I deploy my site with **Vercel** and **Render**, with auto deploy from GitHub.
 - ✨ I like turning small ideas into live pages that anyone can open.
